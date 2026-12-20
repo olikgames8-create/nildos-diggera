@@ -1,0 +1,15 @@
+name: ArcadiaHunters
+version: 1.0.0
+main: pl.arcadia.hunters.ArcadiaHuntersPlugin
+api-version: '1.21.11'
+author: OpenAI
+website: https://papermc.io/
+description: Fan-made Trollhunters-inspired plugin with an amulet, Triumbric stones, Shadow Realm, Killahead Bridge, Gunmar and goblins.
+commands:
+  toa:
+    description: Main command for ArcadiaHunters.
+    usage: /toa help
+permissions:
+  arcadiahunters.admin:
+    description: Allows management of ArcadiaHunters.
+    default: op
